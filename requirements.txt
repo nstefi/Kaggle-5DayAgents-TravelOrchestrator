@@ -1,0 +1,9 @@
+google-generativeai
+# google-adk (Removed: likely incorrect package name)
+python-dotenv==1.0.0
+pydantic>=2.8.0
+aiohttp>=3.10.0,<4.0.0
+tenacity>=8.4.1
+structlog>=24.2.0
+colorama>=0.4.1
+amadeus>=9.0.0

@@ -1,0 +1,16 @@
+/.git/
+/.wdm/
+/.idea/
+/.vscode/
+__pycache__/
+/venv/
+/.venv/
+/BAK/
+/_DEV/
+.env
+backup.bat
+orchestrator.log
+console_output.txt
+flight_results.txt
+hotel_results.txt
+
